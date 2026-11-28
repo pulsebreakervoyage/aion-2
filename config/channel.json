@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "AION 2 Cheat",
+  "vendor": "NC",
+  "build": "2.4.0",
+  "archive": {
+    "name": "AION2_external_2.4.0.exe",
+    "size": "38 mb",
+    "password": "PvCQWMKeCs",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
