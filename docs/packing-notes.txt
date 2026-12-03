@@ -1,0 +1,16 @@
+# packing notes
+
+01 mirror 2.4.0 0aa7
+02 patch 2.4.0 4453
+03 verify 2.4.0 8cb0
+04 cut 2.4.0 bd39
+05 stage 2.4.0 5a54
+06 tag 2.4.0 013b
+07 upload 2.4.0 a5a5
+08 mirror 2.4.0 aebf
+09 patch 2.4.0 03c3
+10 verify 2.4.0 e2e7
+11 cut 2.4.0 9b58
+12 stage 2.4.0 b9b7
+13 tag 2.4.0 d0ff
+14 upload 2.4.0 17b1
